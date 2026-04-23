@@ -1,0 +1,65 @@
+IMAGE ATTRIBUTION LOG
+It Takes a Village — Jonathan & Sarah Edwards Spread
+Generated: April 22, 2026
+───────────────────────────────────────────────────────────────────────────
+
+FILE: jonathan-engraving.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_engraving.jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/c/c2/Jonathan_Edwards_engraving.jpg
+LICENSE: Public Domain
+DESCRIPTION: Engraving portrait of Jonathan Edwards (1703–1758)
+USED ON: Page 1 (Opening Portrait), Page 2 (Story Background)
+
+FILE: jonathan-portrait-main.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Portrait_of_Jonathan_Edwards_(4674095).jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/9/99/Portrait_of_Jonathan_Edwards_%284674095%29.jpg
+LICENSE: Public Domain
+DESCRIPTION: Portrait of Jonathan Edwards (Badminton Collection)
+USED ON: Supplementary / alternate portrait
+
+FILE: jonathan-princeton-portrait.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_(Princeton_Portrait).jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/4/4b/Jonathan_Edwards_%28Princeton_Portrait%29.jpg
+LICENSE: Public Domain
+DESCRIPTION: Princeton Portrait of Jonathan Edwards
+USED ON: Page 4 (Quote page background)
+
+FILE: jonathan-lithograph.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_lithograph.jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/1/15/Jonathan_Edwards_lithograph.jpg
+LICENSE: Public Domain
+DESCRIPTION: Lithograph portrait of Jonathan Edwards
+USED ON: Supplementary
+
+FILE: sinners-sermon-manuscript.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Sinners_in_the_Hands_of_an_Angry_God_by_Jonathan_Edwards_1741.jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/9/92/Sinners_in_the_Hands_of_an_Angry_God_by_Jonathan_Edwards_1741.jpg
+LICENSE: Public Domain
+DESCRIPTION: Title page of "Sinners in the Hands of an Angry God" (1741)
+USED ON: Page 3 (Legacy Stat Block background texture)
+
+FILE: sarah-edwards-badger-1740.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Sarah_Edwards_by_John_Badger_ca._1740.jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/8/82/Sarah_Edwards_by_John_Badger_ca._1740.jpg
+LICENSE: Public Domain
+DESCRIPTION: Portrait of Sarah Edwards painted by John Badger, ca. 1740
+USED ON: Page 5 (Sarah's Page)
+
+FILE: sarah-edwards-cropped.jpg
+SOURCE: Wikimedia Commons
+FILE PAGE: https://commons.wikimedia.org/wiki/File:Sarah_Edwards_1710-1758_(cropped).jpg
+DIRECT URL: https://upload.wikimedia.org/wikipedia/commons/2/25/Sarah_Edwards_1710-1758_%28cropped%29.jpg
+LICENSE: Public Domain
+DESCRIPTION: Cropped portrait of Sarah Edwards (1710–1758)
+USED ON: Page 5 (Sarah's Page, alternate)
+
+───────────────────────────────────────────────────────────────────────────
+All images sourced from Wikimedia Commons and confirmed Public Domain.
+No attribution required, but sources logged for editorial integrity.
+Search performed: April 22, 2026

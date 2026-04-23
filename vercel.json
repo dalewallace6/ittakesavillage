@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/output/preview.html" },
+    { "source": "/preview", "destination": "/output/preview.html" },
+    { "source": "/spread", "destination": "/output/edwards-spread.html" }
+  ]
+}
